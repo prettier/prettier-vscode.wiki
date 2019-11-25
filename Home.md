@@ -1,3 +1,3 @@
 Welcome to the prettier-vscode wiki!
 
-[Creating a Good Issue]
+[[Writing a Good Issue]]
