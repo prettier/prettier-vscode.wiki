@@ -2,6 +2,58 @@ In order for the authors of this project to diagnose your problem, you must writ
 
 ## 1. Always use the Issue template provided.
 
-Issues that do not use one of the templates will be immediately closed by a bot.
+Issues that do not use one of the templates will be immediately closed by a bot. Click the "Get Started" button on to create a "Bug report".
 
 ![Issue Template](images/issue-template.png)
+
+## 2. Complete All Information and Check off the Tasks
+
+The issue template contains a list of tasks that MUST be completed. After you have completed each task, check off the box as shown below.
+
+```
+- [x] Write a summary of your issue
+- [ ] Include a link to a github repo that can be used to reproduce the issue or exact reproduction steps.
+- [ ] Provide the expected result
+- [ ] Provide the actual result
+- [ ] Include extension, os, and vs code information
+- [ ] Include Prettier extension log
+```
+
+### 3. Use the Template Headings
+
+When completing each task, place the information in the correct template heading and REPLACE the existing text. For example, in the summary heading you will see the following.
+
+```
+### Summary
+
+_Short summary of what is going on or to provide context_.
+```
+
+This should be changed to your real summary as follows.
+
+```
+### Summary
+
+Here is the summary of my issue...
+```
+
+### 4. ALWAYS Provide the Log Output
+
+The log output of the extension is the most important information we can use to diagnose problems. If you are having trouble with a particular file you **MUST** format the file before you capture the output.
+
+Here are the steps to gathing a good log.
+
+1. Open VS Code to your project
+2. Open the file you want to format
+3. Run the command **Format Document**
+   ![Format Document](images/format-document.png)
+4. Click the Prettier button in the toolbar to open the log.
+   ![Prettier Button](images/prettier-button.png)
+5. Copy the **FULL** Text of the output log. DO NOT PASTE A SCREENSHOT!
+   ![Prettier Log](images/log.png)
+6. Replace the `LOG GOES HERE` text with your log
+   ![Log Goes Here](images/log-goes-here.png)
+
+### 5. Submit Your Issue
+
+> Note, please do not be rude, use swear words, otherwise violote our [Code of Conduct](https://github.com/prettier/prettier-vscode/blob/master/CODE_OF_CONDUCT.md). We will not help you if you are a jerk. If you desperately want your issue prioritized, the maintainers of this extension are availible for consultation at a rate of $500 USD per hour with a minimum commitment of 2 hours ($1000 USD) that must be paid in full, in advance.
