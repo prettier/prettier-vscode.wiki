@@ -58,6 +58,6 @@ Here are the steps to gathing a good log.
 
 Most issues involve very specific configurations. The best way to reproduce and fix an issue is to provide a link to a GitHub repo with a minimal reproduction project. **This is also the best way to ensure we look at your issue quickly.** If you only provide steps to reproduce the issue, it is likely it will not get addressed immediately as it is significantly more work for us to set up a new project and try to reproduce the exact conditions.
 
-### 5. Submit Your Issue
+### 6. Submit Your Issue
 
 > Note, please do not be rude, use swear words, otherwise violate our [Code of Conduct](https://github.com/prettier/prettier-vscode/blob/master/CODE_OF_CONDUCT.md). We will not help you if you are a jerk. If you desperately want your issue prioritized, the maintainers of this extension are available for consultation at a rate of $500 USD per hour with a minimum commitment of 2 hours ($1000 USD) that must be paid in full, in advance.
