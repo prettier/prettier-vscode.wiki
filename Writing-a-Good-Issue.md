@@ -12,7 +12,7 @@ The issue template contains a list of tasks that MUST be completed. After you ha
 
 ```
 - [x] Write a summary of your issue
-- [ ] Include a link to a github repo that can be used to reproduce the issue or exact reproduction steps.
+- [ ] Include a link to a GitHub repo that can be used to reproduce the issue or exact reproduction steps.
 - [ ] Provide the expected result
 - [ ] Provide the actual result
 - [ ] Include extension, os, and vs code information
@@ -21,7 +21,7 @@ The issue template contains a list of tasks that MUST be completed. After you ha
 
 ### 3. Use the Template Headings
 
-When completing each task, place the information in the correct template heading and REPLACE the existing text. For example, in the summary heading you will see the following.
+When completing each task, place the information in the correct template heading and REPLACE the existing text. For example, in the summary heading, you will see the following.
 
 ```
 ### Summary
@@ -54,6 +54,10 @@ Here are the steps to gathing a good log.
 6. Replace the `LOG GOES HERE` text with your log
    ![Log Goes Here](images/log-goes-here.png)
 
+### 5. Provide a Sample Github Repo
+
+Most issues involve very specific configurations. The best way to reproduce and fix an issue is to provide a link to a GitHub repo with a minimal reproduction project. **This is also the best way to ensure we look at your issue quickly.** If you only provide steps to reproduce the issue, it is likely it will not get addressed immediately as it is significantly more work for us to set up a new project and try to reproduce the exact conditions.
+
 ### 5. Submit Your Issue
 
-> Note, please do not be rude, use swear words, otherwise violote our [Code of Conduct](https://github.com/prettier/prettier-vscode/blob/master/CODE_OF_CONDUCT.md). We will not help you if you are a jerk. If you desperately want your issue prioritized, the maintainers of this extension are availible for consultation at a rate of $500 USD per hour with a minimum commitment of 2 hours ($1000 USD) that must be paid in full, in advance.
+> Note, please do not be rude, use swear words, otherwise violate our [Code of Conduct](https://github.com/prettier/prettier-vscode/blob/master/CODE_OF_CONDUCT.md). We will not help you if you are a jerk. If you desperately want your issue prioritized, the maintainers of this extension are available for consultation at a rate of $500 USD per hour with a minimum commitment of 2 hours ($1000 USD) that must be paid in full, in advance.
