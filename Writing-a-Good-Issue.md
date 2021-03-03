@@ -41,9 +41,10 @@ Here is the summary of my issue...
 
 The log output of the extension is the most important information we can use to diagnose problems. If you are having trouble with a particular file you **MUST** format the file before you capture the output.
 
-Here are the steps to gathing a good log.
+Here are the steps to collecting a good log.
 
-1. Open VS Code to your project
+1. Enable Debug Logs (Version 6+ only). THIS IS IMPORTANT. Go to Settings > Extensions > Prettier > Enable Debug Logs
+2. Restart VS Code
 2. Open the file you want to format
 3. Run the command **Format Document**
    ![Format Document](images/format-document.png)
