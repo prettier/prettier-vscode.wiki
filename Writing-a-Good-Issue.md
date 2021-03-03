@@ -44,15 +44,16 @@ The log output of the extension is the most important information we can use to 
 Here are the steps to collecting a good log.
 
 1. Enable Debug Logs (Version 6+ only). THIS IS IMPORTANT. Go to Settings > Extensions > Prettier > Enable Debug Logs
+   ![Format Document](images/debug-log.png)
 2. Restart VS Code
-2. Open the file you want to format
-3. Run the command **Format Document**
+3. Open the file you want to format
+4. Run the command **Format Document**
    ![Format Document](images/format-document.png)
-4. Click the Prettier button in the toolbar to open the log.
+5. Click the Prettier button in the toolbar to open the log.
    ![Prettier Button](images/prettier-button.png)
-5. Copy the **FULL** Text of the output log. DO NOT PASTE A SCREENSHOT!
+6. Copy the **FULL** Text of the output log. DO NOT PASTE A SCREENSHOT!
    ![Prettier Log](images/log.png)
-6. Replace the `LOG GOES HERE` text with your log
+7. Replace the `LOG GOES HERE` text with your log
    ![Log Goes Here](images/log-goes-here.png)
 
 ### 5. Provide a Sample Github Repo
